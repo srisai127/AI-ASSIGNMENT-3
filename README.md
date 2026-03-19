@@ -97,9 +97,8 @@ A* is more efficient than Dijkstra because it uses heuristic information to guid
 
 This project demonstrates the application of pathfinding algorithms for UGV navigation under both static and dynamic conditions. A* proves to be efficient due to heuristic guidance, while Dijkstra guarantees optimal solutions without heuristics. Dynamic environments introduce additional complexity, requiring continuous replanning for effective navigation.
 
----
 
-## Future Scope
+
 
 * Integration with real-world map data
 * Implementation of advanced algorithms such as D* Lite
